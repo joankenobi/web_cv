@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Joan David Blanco Medina | Analista de Gestión Académica Virtual</title>
+    <style>
+        :root {
+            --primary-color: #1a365d;
+            --secondary-color: #2b6cb0;
+            --text-color: #2d3748;
+            --bg-light: #f7fafc;
+            --border-color: #cbd5e0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--text-color);
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.5;
+        }
+
+        .cv-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-radius: 4px;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+
+        .header-info h1 {
+            margin: 0 0 5px 0;
+            color: var(--primary-color);
+            font-size: 24px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .header-info h2 {
+            margin: 0 0 12px 0;
+            color: var(--secondary-color);
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .contact-details {
+            font-size: 13px;
+            color: #4a5568;
+        }
+
+        .contact-details p {
+            margin: 3px 0;
+        }
+
+        .photo-container {
+            width: 120px;
+            height: 140px;
+            border: 2px solid var(--border-color);
+            border-radius: 4px;
+            overflow: hidden;
+            background-color: var(--bg-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        section {
+            margin-bottom: 22px;
+        }
+
+        h3.section-title {
+            color: var(--primary-color);
+            font-size: 15px;
+            text-transform: uppercase;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 4px;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+
+        p.summary {
+            font-size: 13.5px;
+            text-align: justify;
+            margin: 0;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            font-size: 13px;
+        }
+
+        .skills-category ul {
+            margin: 4px 0 0 0;
+            padding-left: 18px;
+        }
+
+        .skills-category li {
+            margin-bottom: 4px;
+        }
+
+        .experience-item, .education-item {
+            margin-bottom: 16px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            font-size: 14px;
+            color: var(--primary-color);
+        }
+
+        .item-sub {
+            font-style: italic;
+            font-size: 13px;
+            color: #4a5568;
+            margin-bottom: 6px;
+        }
+
+        ul.description-list {
+            margin: 4px 0 0 0;
+            padding-left: 18px;
+            font-size: 13px;
+        }
+
+        ul.description-list li {
+            margin-bottom: 4px;
+        }
+
+        @media print {
+            body {
+                background: none;
+                padding: 0;
+            }
+            .cv-container {
+                box-shadow: none;
+                padding: 20px;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-container">
+    <header>
+        <div class="header-info">
+            <h1>Joan David Blanco Medina</h1>
+            <h2>Analista de Gestión Académica Virtual</h2>
+            <div class="contact-details">
+                <p><strong>Cédula de Identidad:</strong> V-25.735.001 | <strong>Edad:</strong> 31 años</p>
+                <p><strong>Ubicación:</strong> Guatire, Edo. Miranda (Residenciado en la zona Guarenas-Guatire)</p>
+                <p><strong>Teléfono:</strong> 0412-2129362 | <strong>Correo:</strong> joan1233blanco@gmail.com</p>
+                <p><strong>Disponibilidad:</strong> Presencial completa de Lunes a Sábado</p>
+            </div>
+        </div>
+        <div class="photo-container">
+            <!-- Asigna la ruta de tu imagen en el atributo src -->
+            <img src="C:\Users\Public\Documents\Programacion\JavaScript\cv_joan\cv foto.png" alt="Fotografía de Joan Blanco">
+        </div>
+    </header>
+
+    <section>
+        <h3 class="section-title">Perfil Profesional</h3>
+        <p class="summary">
+            Ingeniero Mecatrónico con avanzada solvencia tecnológica y analítica, con experiencia en la administración de entornos virtuales, soporte técnico e-learning y procesamiento de datos de gestión. Amplia trayectoria en acompañamiento pedagógico/técnico, mentoring de equipos y elaboración de manuales de uso operativo de hasta 65 páginas para plataformas académicas. Experto en la integración de herramientas en la nube (Google Workspace, vinculación Forms-Sheets), gestión de bases de datos y elaboración de reportes en Excel. Adicionalmente, aplico tecnologías de Inteligencia Artificial para la optimización de procesos institucionales bajo estrictos criterios de protección y confidencialidad de datos de docentes y alumnos. Residenciado en Guatire con disponibilidad presencial inmediata.
+        </p>
+    </section>
+
+    <section>
+        <h3 class="section-title">Competencias Clave y Herramientas Tecnológicas</h3>
+        <div class="skills-grid">
+            <div class="skills-category">
+                <strong>Gestión Virtual & Soporte LMS:</strong>
+                <ul>
+                    <li>Supervisión de aulas virtuales y plataformas de aprendizaje online.</li>
+                    <li>Atención integral y acompañamiento a profesores y estudiantes.</li>
+                    <li>Mesa de ayuda y gestión de tickets de soporte (Jira Service Management).</li>
+                </ul>
+            </div>
+            <div class="skills-category">
+                <strong>Análisis de Datos & Google Workspace:</strong>
+                <ul>
+                    <li>Google Drive, Docs, Sheets y automatización de respuestas vía Google Forms.</li>
+                    <li>Procesamiento, normalización de datos y reportes operativos en Excel.</li>
+                    <li>Generación de métricas e informes de gestión para la toma de decisiones.</li>
+                </ul>
+            </div>
+            <div class="skills-category">
+                <strong>Comunicación & Diseño Instruccional:</strong>
+                <ul>
+                    <li>Redacción de manuales técnicos, instructivos y comunicados institucionales.</li>
+                    <li>Diseño de presentaciones de instrucción para alumnos y docentes en PowerPoint.</li>
+                    <li>Mentoring, liderazgo colaborativo y comunicación efectiva.</li>
+                </ul>
+            </div>
+            <div class="skills-category">
+                <strong>Uso Ético de Inteligencia Artificial:</strong>
+                <ul>
+                    <li>Optimización de flujos de trabajo administrativos mediante herramientas de IA.</li>
+                    <li>Verificación crítica de contenidos e integridad de información.</li>
+                    <li>Protocolos de seguridad para la privacidad de datos académicos.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h3 class="section-title">Experiencia Laboral</h3>
+        
+        <div class="experience-item">
+            <div class="item-header">
+                <span>Desarrollador de Software & Colaboración Técnica</span>
+                <span>Dic 2022 – 2026</span>
+            </div>
+            <div class="item-sub">Banco Galicia (Argentina)</div>
+            <ul class="description-list">
+                <li>Impulsé la colaboración técnica y el mentoring dentro del equipo, elevando los estándares de comunicación efectiva, calidad operativa y acompañamiento continuo.</li>
+                <li>Participé en la optimización y refactorización de servicios digitales, garantizando la disponibilidad y confiabilidad del sistema ante altos volúmenes de usuarios.</li>
+                <li>Elaboré documentación técnica e instructivos de procesos para la estandarización de flujos operativos y reducción de incidencias.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="item-header">
+                <span>Ingeniero de Software y Analista de Datos</span>
+                <span>May 2021 – Nov 2022</span>
+            </div>
+            <div class="item-sub">Geopulso</div>
+            <ul class="description-list">
+                <li>Procesé y normalicé conjuntos de datos heterogéneos para el diseño de reportes analíticos e indicadores clave de rendimiento.</li>
+                <li>Implementé flujos de datos automatizados (pipelines) e instrumentos de recolección de información para optimizar la toma de decisiones estratégicas.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="item-header">
+                <span>Analista de Soporte a Plataforma Virtual / EdTech</span>
+                <span>Jul 2021 – Oct 2021</span>
+            </div>
+            <div class="item-sub">Universidad Nacional Experimental Politécnica (UNEXPO)</div>
+            <ul class="description-list">
+                <li>Administré e inicialicé el sistema de soporte al usuario mediante <strong>Jira Service Management</strong> para la plataforma de educación virtual institucional.</li>
+                <li>Supervisé y presté atención directa a profesores y estudiantes en la resolución de incidencias y consultas generales del aula virtual.</li>
+                <li>Redacté y estructuré un <strong>manual instructivo de 65 páginas</strong> para guiar a docentes y alumnos sobre el uso operativo de la plataforma.</li>
+                <li><strong>Logro destacado:</strong> Solucioné más de 200 requerimientos de usuarios a costo cero mediante la implementación de herramientas tecnológicas externas.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h3 class="section-title">Formación Académica</h3>
+        <div class="education-item">
+            <div class="item-header">
+                <span>Ingeniería Mecatrónica</span>
+                <span>Graduado 2020</span>
+            </div>
+            <div class="item-sub">Universidad Nacional Experimental Politécnica Antonio José de Sucre (UNEXPO)</div>
+        </div>
+    </section>
+
+    <section>
+        <h3 class="section-title">Formación Continua</h3>
+        <ul class="description-list">
+            <li>Capacitación continua en entornos virtuales de aprendizaje, análisis de datos y tecnologías e-learning.</li>
+        </ul>
+    </section>
+</div>
+
+</body>
+</html>

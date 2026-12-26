@@ -22,8 +22,8 @@ const summary = {
 const workExperience: WorkExperience = {
   titulo: "Experiencia Laboral",
   text: [
-    AllWorkExperiences.cientificoDeDatosGeopulso,
     AllWorkExperiences.frelancerBackendBancoGalicia,
+    AllWorkExperiences.cientificoDeDatosGeopulso,
     AllWorkExperiences.activoDeSoporteTecnicoUnexpo,
   ],
 }

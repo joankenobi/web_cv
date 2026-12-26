@@ -58,7 +58,7 @@ const fullStackBancoGalicia: workExperienceText = {
 
 const cientificoDeDatosGeopulsoJoel: workExperienceText = {
     job: "Ingeniero de Software y Científico de Datos",
-    duration: "Geopulso | May 2021 - Nov 2022",
+    duration: "Geopulso | Mar 2022 - Nov 2022",
     description: [
         "Diseñé e implementé modelos predictivos para mercados financieros, integrando pipelines de datos automatizados.",
         "Procesé y normalicé complejos sets de datos heterogéneos para el entrenamiento de modelos analíticos.",
@@ -68,7 +68,7 @@ const cientificoDeDatosGeopulsoJoel: workExperienceText = {
 
 const cientificoDeDatosGeopulsoJoan: workExperienceText = {
     job: "Desarrollador de software y científico de datos",
-    duration: "Geopulso | May 2021-Nov 2022",
+    duration: "Geopulso | Mar 2022-Nov 2022",
     description: [
         "Desarrollé un software informático capaz de obtener el pronóstico de operaciones financieras para la inversión en criptomonedas utilizando herramientas de ciencias de datos y machine learning.",
         "Analicé y procesé más de 3000 datos de diferentes fuentes.",

@@ -43,7 +43,6 @@ const skills = {
     Allskills.React,
     Allskills.Python,
     Allskills.Java,
-    Allskills.SQLNoSQLdatabases,
     Allskills.RESTfulAPIs,
     Allskills.Selenium,
     Allskills.Git,
